@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Pick the theme before the first paint; src/lib/theme.ts applies the same rule once the app starts.
+      try {
+        var theme = localStorage.getItem('pdf-toolkit-theme');
+        if (theme !== 'dark' && theme !== 'light') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    </script>
+    <title>PDF 툴킷 — 로컬 PDF 간편 도구</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

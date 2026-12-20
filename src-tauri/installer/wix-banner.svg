@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="493" height="58" viewBox="0 0 493 58">
+  <!-- WiX bannerPath (493x58). Dialog title/description text is drawn over the
+       LEFT side, so the left ~75% stays plain white; brand art sits on the right. -->
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="493" height="58" fill="#FFFFFF"/>
+  <path d="M370 0 H493 V58 H350 Z" fill="url(#fade)"/>
+  <path d="M430 0 H493 V58 H410 Z" fill="#1D4ED8" opacity="0.10"/>
+  <image href="icon.svg" xlink:href="icon.svg" x="441" y="7" width="44" height="44"/>
+</svg>

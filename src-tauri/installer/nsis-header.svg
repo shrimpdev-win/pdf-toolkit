@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150" height="57" viewBox="0 0 150 57">
+  <!-- NSIS headerImage (150x57). Rasterised to nsis-header.bmp (24-bit). -->
+  <rect width="150" height="57" fill="#FFFFFF"/>
+  <image href="icon.svg" xlink:href="icon.svg" x="6" y="8" width="41" height="41"/>
+  <text x="52" y="29" font-family="'Malgun Gothic', 'Segoe UI', sans-serif" font-weight="700"
+        font-size="16" fill="#0F172A">PDF 툴킷</text>
+  <text x="52.5" y="44" font-family="'Segoe UI', sans-serif" font-weight="600"
+        font-size="10" letter-spacing="0.3" fill="#1D4ED8">PDF Toolkit</text>
+</svg>

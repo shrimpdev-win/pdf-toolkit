@@ -1,0 +1,188 @@
+/*
+ * PDF Toolkit v0.4.0 — Shared Design Tokens (Single Source of Truth)
+ * Consumed by both the Tauri app (src/styles/app.css) and Modern Custom Setup (installer/build.rs).
+ * Consensus: Bindery (회녹색 재단 매트 + 코발트 잉크 + 흰 종이 고정) — WCAG AA verified.
+ */
+
+:root {
+  --font-ui: 'Segoe UI Variable Text', 'Segoe UI', 'Malgun Gothic', system-ui, sans-serif;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI', 'Malgun Gothic', system-ui, sans-serif;
+  --font-mono: 'Cascadia Mono', 'Cascadia Code', Consolas, 'Malgun Gothic', monospace;
+
+  /* Spacing */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+
+  /* Radius: sharp paper (2px), rounded UI controls (6-14px) */
+  --r-paper: 2px;
+  --r-sm: 6px;
+  --r-control: 6px;
+  --r-md: 10px;
+  --r-panel: 10px;
+  --r-lg: 14px;
+  --r-dialog: 14px;
+  --r-pill: 999px;
+
+  /* Heights */
+  --h-sm: 28px;
+  --h-md: 32px;
+  --h-input: 34px;
+  --h-lg: 44px;
+  --h-cta: 46px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --t-press: 90ms;
+  --t-fast: 115ms ease;
+  --t-state: 160ms;
+  --t-move: 220ms;
+}
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Bindery neutral surfaces (subtle green-gray cutting mat) */
+  --mat: #DCE2E1;
+  --bg-canvas: #DCE2E1;
+  --chrome: #F8FAF9;
+  --bg-app: #F8FAF9;
+  --bg-bar: #F8FAF9;
+  --surface: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --sunken: #EEF2F1;
+  --bg-subtle: #EEF2F1;
+  --hover: #E5ECEA;
+  --bg-hover: #E5ECEA;
+  --bg-sel: #E5EBFD;
+  --seg-on: #FFFFFF;
+
+  /* Text */
+  --text-1: #17201B;
+  --text-2: #48564F;
+  --text-3: #54615A;
+
+  /* Borders (control borders >= 3:1 against surfaces & mat) */
+  --line: #CFD8D6;
+  --border: #CFD8D6;
+  --line-control: #6C7A73;
+  --border-strong: #6C7A73;
+
+  /* Primary Accent — Cobalt Ink */
+  --accent: #1F4BD8;
+  --accent-hover: #183CB0;
+  --accent-press: #122F8C;
+  --accent-tint: #E5EBFD;
+  --accent-text: #1B3FB5;
+  --on-accent: #FFFFFF;
+
+  /* Semantic Status */
+  --trust-bg: #DFF3EC;
+  --trust-text: #0B6150;
+  --trust-border: #9FD9C7;
+  --ok-bg: #DDF3E2;
+  --ok-text: #17643A;
+  --warn-bg: #FFF0CC;
+  --warn-text: #7A4A00;
+  --err-bg: #FCE4E0;
+  --err-text: #A8261B;
+
+  /* Paper & Overlays */
+  --paper: #FFFFFF;
+  --paper-back: #CBD6D3;
+  --paper-line: #C5D0CD;
+  --paper-dim: 1;
+  --chip-bg: rgba(23, 32, 27, 0.88);
+  --chip-text: #FFFFFF;
+  --scrim: rgba(23, 32, 27, 0.50);
+
+  /* Document Spine & Result Ribbon Colors (8 distinct high-contrast hues) */
+  --doc-1: #0F766E;
+  --doc-2: #B45309;
+  --doc-3: #7C3AED;
+  --doc-4: #BE185D;
+  --doc-5: #0369A1;
+  --doc-6: #4D7C0F;
+  --doc-7: #475569;
+  --doc-8: #9A3412;
+
+  /* Elevations (paper, lifted paper, popover/dialog only) */
+  --e-paper: 0 0 0 1px rgba(23, 32, 27, 0.11), 0 1px 2px rgba(23, 32, 27, 0.10), 0 6px 14px -6px rgba(23, 32, 27, 0.22);
+  --e-lift: 0 0 0 1px rgba(23, 32, 27, 0.14), 0 18px 32px -10px rgba(23, 32, 27, 0.36);
+  --e-pop: 0 0 0 1px rgba(23, 32, 27, 0.10), 0 16px 40px -12px rgba(23, 32, 27, 0.30);
+  --shadow-sm: var(--e-paper);
+  --shadow-md: var(--e-pop);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --mat: #0E1312;
+  --bg-canvas: #0E1312;
+  --chrome: #151C1A;
+  --bg-app: #151C1A;
+  --bg-bar: #151C1A;
+  --surface: #1D2623;
+  --bg-card: #1D2623;
+  --sunken: #121816;
+  --bg-subtle: #1A221F;
+  --hover: #283430;
+  --bg-hover: #283430;
+  --bg-sel: #26335E;
+  --seg-on: #313F3A;
+
+  --text-1: #EDF2F0;
+  --text-2: #ADBBB6;
+  --text-3: #92A19C;
+
+  --line: #2C3734;
+  --border: #2C3734;
+  --line-control: #6E7E78;
+  --border-strong: #6E7E78;
+
+  --accent: #9DB4FF;
+  --accent-hover: #BACAFF;
+  --accent-press: #7F9AF5;
+  --accent-tint: #25335E;
+  --accent-text: #C4D2FF;
+  --on-accent: #0B1740;
+
+  --trust-bg: #12352C;
+  --trust-text: #7FDCC3;
+  --trust-border: #276B59;
+  --ok-bg: #153822;
+  --ok-text: #8ADDA6;
+  --warn-bg: #3D2E0B;
+  --warn-text: #F5CB6B;
+  --err-bg: #451C18;
+  --err-text: #FFB0A6;
+
+  /* Paper stays bright in dark mode so print colors stay accurate */
+  --paper: #F4F5F2;
+  --paper-back: #CBD6D3;
+  --paper-line: #4C5B57;
+  --paper-dim: 0.95;
+  --chip-bg: rgba(14, 19, 18, 0.92);
+  --chip-text: #EDF2F0;
+  --scrim: rgba(0, 0, 0, 0.64);
+
+  --doc-1: #2DB5A6;
+  --doc-2: #E08A2E;
+  --doc-3: #A98BFA;
+  --doc-4: #EE6FA4;
+  --doc-5: #45AEE0;
+  --doc-6: #8DB93A;
+  --doc-7: #9AA8BA;
+  --doc-8: #E0795A;
+
+  --e-paper: 0 0 0 1px rgba(0, 0, 0, 0.50), 0 8px 18px -8px rgba(0, 0, 0, 0.72);
+  --e-lift: 0 0 0 1px rgba(0, 0, 0, 0.60), 0 22px 36px -10px rgba(0, 0, 0, 0.82);
+  --e-pop: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 18px 44px -12px rgba(0, 0, 0, 0.80);
+  --shadow-sm: var(--e-paper);
+  --shadow-md: var(--e-pop);
+}

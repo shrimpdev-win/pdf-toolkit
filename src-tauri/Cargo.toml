@@ -1,0 +1,28 @@
+[package]
+name = "pdf-toolkit"
+version = "0.4.0"
+description = "PDF 툴킷 — Windows용 로컬 PDF 합치기 · 용량 줄이기 · 페이지 정리 · 나누기 · 이미지 저장 · 비밀번호 보호 도구"
+authors = ["shrimpdev <shrimpdev001@gmail.com>"]
+license = "GPL-3.0-only"
+repository = "https://github.com/shrimpdev-win/pdf-toolkit"
+homepage = "https://shrimpdev.win/en/programs/pdf-toolkit/"
+edition = "2024"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+pdf-toolkit-core.workspace = true
+uuid.workspace = true
+serde.workspace = true
+lru = "0.16"
+sha2 = "0.11"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.56"
+
+[dev-dependencies]
+lopdf.workspace = true
+tempfile.workspace = true

@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF Toolkit Setup</title>
+<style>
+__TOKENS__
+__CSS__
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="stage" id="stage-drag">
+    <div class="stage-top">
+      <span class="ver-pill" id="version"></span>
+    </div>
+    <div class="paper-cluster" aria-hidden="true">
+      <div class="paper-sheet back"></div>
+      <div class="paper-sheet front">
+        <img draggable="false" width="76" height="76" alt="" src="data:image/png;base64,__ICON__">
+        <div class="paper-lines"><i></i><i></i><i class="short"></i></div>
+      </div>
+    </div>
+    <div class="stage-foot">
+      <div class="trust-pill">
+        <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5l6 2.5v4.8c0 3.7-2.5 6.8-6 7.7-3.5-.9-6-4-6-7.7V5l6-2.5z"/><path d="M7.5 10.2l1.7 1.7 3.5-3.6"/></svg>
+        <span id="trust"></span>
+      </div>
+      <div class="ribbon-deco" aria-hidden="true">
+        <i class="seg-1"></i><i class="seg-2"></i><i class="seg-3"></i>
+      </div>
+    </div>
+  </aside>
+
+  <main class="panel">
+    <header id="drag">
+      <span class="brand-sub" id="subtitle"></span>
+      <button id="close" type="button">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M3.5 12.5l9-9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <div class="content">
+      <h1 id="title">PDF Toolkit</h1>
+      <p id="message" role="status"></p>
+
+      <section id="s-start" class="card">
+        <button id="o-desk" type="button" aria-pressed="false">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="10.5" rx="1.75"/><path d="M7 16.5h6M10 14v2.5"/></svg>
+          <span class="opt-text"><strong></strong><small></small></span>
+          <i class="switch"></i>
+        </button>
+        <button id="o-menu" type="button" aria-pressed="false">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 3h7.5l3.5 3.5V17h-11z"/><path d="M12 3v3.5h3.5"/><path d="M7 11h6M7 13.8h4"/></svg>
+          <span class="opt-text"><strong></strong><small></small></span>
+          <i class="switch"></i>
+        </button>
+      </section>
+
+      <section id="progress" class="card progress-card" hidden>
+        <div class="progress-head">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="phase"></span>
+        </div>
+        <div class="meter" role="progressbar">
+          <div class="meter-track"><i class="seg-a"></i><i class="seg-b"></i><i class="seg-c"></i></div>
+        </div>
+      </section>
+
+      <div class="path-row">
+        <span id="path-label"></span>
+        <div id="path" dir="ltr"></div>
+      </div>
+
+      <button id="btn-go" type="button"></button>
+    </div>
+
+    <footer>
+      <span>shrimpdev</span>
+      <button id="license" type="button">GNU GPL 3.0</button>
+    </footer>
+  </main>
+</div>
+
+<dialog aria-labelledby="license-title">
+  <strong id="license-title">PDF Toolkit</strong>
+  <p id="legal"></p>
+  <form method="dialog"><button id="back" type="submit"></button></form>
+</dialog>
+
+<script>
+const boot = __BOOT__;
+__JS__
+</script>
+</body>
+</html>
